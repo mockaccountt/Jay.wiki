@@ -26,4 +26,9 @@ Email me at my fake email id: [ jay@gmail.com ](mailto:jay@gmail.com)
 # Table of content
 
 1. [How to create a table](#how-to-create-a-table)
-2. [How to create an email id](
+2. [How to create an email id](#how-to-create-an-email-link)
+
+|S.no | Title | 
+---|---|---
+|1.| text 2 | text 3 |
+|2.| text 2 | text 3 |
