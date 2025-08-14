@@ -34,6 +34,12 @@ Email me at my fake email id: [ jay@gmail.com ](mailto:jay@gmail.com)
 | 1. | [How to create a table](#how-to-create-a-table) |
 | 2. | [How to create an email id](#how-to-create-an-email-link) |
 
+# Insert image
+
+Upload the image in your repository and they copy its url and paste it here on the syntax
+
+![image](https://github.com/mockaccountt/Jay/blob/main/image-708.png)
+
 # Insert Youtube link with HTML Syntax
 
 To embed a video link to a YouTube video:​
