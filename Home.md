@@ -8,4 +8,14 @@ Here we are learning Markup Language
 ##### Heading 5 
 ######  Heading 6
 - Working only till size 6
-####### Heading 7
+
+# How to create a table
+
+| col 1 | col 2 | col 3 |
+---|---|---
+| text 1 | text 2 | text 3 |
+| text 1 | text 2 | text 3 |
+| text 1 | text 2 | text 3 |
+| text 1 | text 2 | text 3 |
+
+
