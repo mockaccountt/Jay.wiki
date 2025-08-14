@@ -18,4 +18,9 @@ Here we are learning Markup Language
 | text 1 | text 2 | text 3 |
 | text 1 | text 2 | text 3 |
 
+# Create an email link
+
+[ jay@gmail.com ](mailto:jay@gmail.com)
+
+
 
