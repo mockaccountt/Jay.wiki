@@ -33,3 +33,21 @@ Email me at my fake email id: [ jay@gmail.com ](mailto:jay@gmail.com)
 ---|---
 | 1. | [How to create a table](#how-to-create-a-table) |
 | 2. | [How to create an email id](#how-to-create-an-email-link) |
+
+# Insert Youtube link with HTML Syntax
+
+To embed a video link to a YouTube video:​
+
+<div align="left"> ​
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> ​
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> ​
+	</a> ​
+</div>
+
+Testing: yayy!
+
+<div align="left"> ​
+	<a href="https://www.youtube.com/watch?v=OT216Rrg0jY"> ​
+		<img src="https://img.youtube.com/vi/OT216Rrg0jY/0.jpg" style="width:100%;"> ​
+	</a> ​
+</div>
